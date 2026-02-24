@@ -1,0 +1,5 @@
+matplotlib==3.10.8
+numpy==2.4.2
+pygame==2.6.1
+torch==2.2.2
+tqdm==4.67.3
